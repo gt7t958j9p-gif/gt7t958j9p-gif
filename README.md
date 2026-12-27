@@ -1,3 +1,5 @@
+<img align="right" width="144" height="144" src="./pip-knight.gif" alt="Pip, a little knight in orange headphones, blinking and swinging his boots">
+
 # Hi, I’m Bao Do
 
 I build automations for work I understand firsthand. After more than 7,650 deliveries, I know how much time a team can spend figuring out what happened to a package. That experience led me to study business administration and applied AI at Campus and build automation projects through TripleTen.
